@@ -1,3 +1,4 @@
+<pre>
 Welcome to the RubiksMessBox wiki!
 Started this project to test my ability in a standalone project without all the random crap my Cs classes place into project files
 just so then i can try and understand a development journey
@@ -7,3 +8,4 @@ just so then i can try and understand a development journey
 -threading
 -awt/swing
 -2D game dev tutorial binging
+</pre>
